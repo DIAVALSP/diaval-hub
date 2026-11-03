@@ -7,13 +7,13 @@
 - Grupos (`GROUPS`): `seduc` ("SEDUC — Sistemas oficiais"), `dashboards` ("Dashboards DIAVAL"), `drive` ("Drive DIAVAL — Avaliações 2026").
 - `src/App.tsx`: no topo o grupo **drive**; embaixo, uma `.c-home-top-row` com **dashboards** (esquerda) e **seduc** (direita) lado a lado.
 - Layout em `src/styles.css`:
-  - `.c-home-top-row` = grid `2fr 1fr` (02/10: voltou de meio a meio para 2/3 + 1/3, porque os dashboards viraram 4).
-  - `.c-home-section-dashboards .c-home-grid` = 4 colunas · `.c-home-section-seduc` = 2 colunas → **dash=4 e sistemas=2 na mesma linha**, cards de tamanho parecido. Se os dashboards voltarem a 3, o layout de 28/09 era `1fr 1fr` com 3 + 3 colunas (2 cards + 1 vazio nos sistemas).
+  - `.c-home-top-row` = grid `5fr 2fr` (03/11/2026: entrou o 5º dashboard, o Mapa; os 7 cards ficam com a mesma largura numa linha só, ~128 px em 1366). Antes era `2fr 1fr` com 4 dashboards.
+  - `.c-home-section-dashboards .c-home-grid` = 5 colunas · `.c-home-section-seduc` = 2 colunas → **dash=5 e sistemas=2 na mesma linha**, cards de tamanho parecido. Se os dashboards voltarem a 3, o layout de 28/09 era `1fr 1fr` com 3 + 3 colunas (2 cards + 1 vazio nos sistemas).
   - `.c-home-section-drive .c-home-grid` = 5 colunas (10 cards = 5 + 5).
 
 ## Estado atual dos cards (02/10/2026)
 - **seduc (2):** Escola Total · Atendimento. *(Repositório SEDUC foi removido.)*
-- **dashboards (4):** Inscrições ENEM 2026 · Painel da Jornada do Provão (https://jornada-provao.vercel.app) · **Simulado SARESP 2º ano EF** (https://simulado-saresp-2ef.vercel.app, entrou em 14/09) · **SARESP 2026** (https://saresp26-gzfncd52.manus.space, entrou em 02/10 a pedido do Jeff: painel de recursos, manuais e formações para supervisores, hospedado no Manus, fora da Vercel da DIAVAL).
+- **dashboards (5):** Inscrições ENEM 2026 · Painel da Jornada do Provão (https://jornada-provao.vercel.app) · **Mapa Cursos Provão** (https://mapa-escolha-cursos.vercel.app, entrou em 03/11/2026 a pedido do Jeff; ⚠️ local, esperando o ok para publicar) · **Simulado SARESP 2º ano EF** (https://simulado-saresp-2ef.vercel.app, entrou em 14/09) · **SARESP 2026** (https://saresp26-gzfncd52.manus.space, entrou em 02/10 a pedido do Jeff: painel de recursos, manuais e formações para supervisores, hospedado no Manus, fora da Vercel da DIAVAL).
 - **Próximas avaliações** (`src/calendar.ts`): uma linha por ano/série. **Até 13/nov** as datas vêm da tabela de avaliações do Painel da Jornada do Provão (`S:2026_jornada_provao\jornada-provao\index.html`, const `AVAL`). **Do fim do ano (16/nov a 17/dez)** vêm do quadro semanal `S:2026_calendario_avaliacoes` (20/10/2026): só SARESP por ano e recuperação (01/12 EM; 02 a 04 e 07/12 geral). **Extra, aprofundamento, repescagem e fechamento ficam fora do portal** (Jeff, 20/10: "no hub tá com muita coisa"); moram só no Excel. Se uma das fontes mudar, mudar aqui também.
 - **Faixa laranja** (`src/banner.ts`): desde 31/10/2026, **parabéns aos professores** pela mobilização + reforço do **Provão da 3ª série** (4 e 5/11) e do **ENEM** (8 e 15/11). Texto ditado pelo Jeff, em 3 linhas. Frase fixa, não se atualiza sozinha: **trocar depois de 15/11** (a anterior, de 20/10, era o reforço do Simulado do ENEM com prazo 23/10).
 - **Avaliação Diagnóstica 2026.2 saiu do portal em 28/09/2026**, a pedido do Jeff. O app segue em aplicacao-avd2.vercel.app.

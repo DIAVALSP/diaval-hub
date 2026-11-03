@@ -57,6 +57,14 @@ export const CARDS: SystemCard[] = [
     group: 'dashboards',
   },
   {
+    id: 'mapa-cursos-provao',
+    icon: '🗺️',
+    label: 'Mapa Cursos Provão',
+    description: 'Escolas e faculdades por URE',
+    url: 'https://mapa-escolha-cursos.vercel.app',
+    group: 'dashboards',
+  },
+  {
     id: 'simulado-saresp-2ef',
     icon: '📚',
     label: 'Simulado SARESP 2º ano EF',

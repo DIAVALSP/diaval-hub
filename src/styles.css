@@ -62,10 +62,11 @@ body {
   margin-bottom: 0;
 }
 
-/* Linha de baixo: Dashboards DIAVAL (4 cards) + SEDUC (2 cards) lado a lado, na mesma linha */
+/* Linha de baixo: Dashboards DIAVAL (5 cards) + SEDUC (2 cards) lado a lado, na mesma linha.
+   03/11/2026: entrou o Mapa dos cursos Provão; 5fr 2fr deixa os 7 cards com a mesma largura. */
 .c-home-top-row {
   display: grid;
-  grid-template-columns: 2fr 1fr;
+  grid-template-columns: 5fr 2fr;
   gap: var(--sp-5);
   margin-bottom: var(--sp-5);
 }
@@ -89,7 +90,7 @@ body {
 }
 
 .c-home-section-dashboards .c-home-grid {
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(5, 1fr);
 }
 
 .c-home-section-drive .c-home-grid {
