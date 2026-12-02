@@ -62,8 +62,8 @@ body {
   margin-bottom: 0;
 }
 
-/* Linha de baixo: Dashboards DIAVAL (5 cards) + SEDUC (2 cards) lado a lado, na mesma linha.
-   03/11/2026: entrou o Mapa dos cursos Provão; 5fr 2fr deixa os 7 cards com a mesma largura. */
+/* Linha de baixo: Dashboards DIAVAL (6 cards) + SEDUC (2 cards) lado a lado, na mesma linha.
+   02/12/2026: entrou a Avaliação Diagnóstica 2026.3; fica em 5fr 2fr porque 6fr 2fr quebra o título da SEDUC. */
 .c-home-top-row {
   display: grid;
   grid-template-columns: 5fr 2fr;
@@ -90,7 +90,7 @@ body {
 }
 
 .c-home-section-dashboards .c-home-grid {
-  grid-template-columns: repeat(5, 1fr);
+  grid-template-columns: repeat(6, minmax(0, 1fr));
 }
 
 .c-home-section-drive .c-home-grid {

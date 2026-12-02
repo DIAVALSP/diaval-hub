@@ -80,6 +80,14 @@ export const CARDS: SystemCard[] = [
     url: 'https://saresp26-gzfncd52.manus.space',
     group: 'dashboards',
   },
+  {
+    id: 'avd3',
+    icon: '📋',
+    label: 'Avaliação Diagnóstica 2026.3',
+    description: 'Inserção de cartões-resposta por URE e escola',
+    url: 'https://aplicacao-avd3.vercel.app',
+    group: 'dashboards',
+  },
   // Copa da Escola saiu do portal em 14/09/2026 (pedido do Jeff). O app segue no ar em copadaescola.vercel.app.
 
   // Drive DIAVAL — pastas das avaliações 2026
